@@ -13,6 +13,11 @@
     },
     "android": {
       "package": "com.venkatk.recoverx",
+      "config": {
+        "googleMaps": {
+          "apiKey": "PLACEHOLDER_KEY"
+        }
+      },
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
