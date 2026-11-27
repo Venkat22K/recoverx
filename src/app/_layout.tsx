@@ -1,7 +1,7 @@
 import { Stack, ThemeProvider, DarkTheme } from "expo-router";
 import { ReportsProvider } from "@/context/ReportsContext";
 import { AuthProvider } from "@/context/AuthContext";
-
+import "@/lib/crash-report";
 export default function RootLayout() {
   return (
     <ThemeProvider value={DarkTheme}>
