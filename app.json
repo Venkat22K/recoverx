@@ -56,6 +56,14 @@
         {
           "locationWhenInUsePermission": "RecoverX uses your location to pin where an item was lost or found."
         }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "extraProguardRules": "-keep class * extends androidx.room.RoomDatabase\n-keep @androidx.room.Entity class *\n-dontwarn androidx.room.paging.**\n-keep class androidx.work.** { *; }"
+          }
+        }
       ]
     ],
     "experiments": {
